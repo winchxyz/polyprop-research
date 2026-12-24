@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the relevant PolyProp article and the original archive listed in the README."
+title: "PolyProp Research — Polymarket leaderboard turnover, sports entry costs and favorite changes"
+authors:
+  - name: "PolyProp"
+type: dataset
+date-released: 2026-12-23
+version: "1.0.0"
+url: "https://polyprop.app/tools#studies"
+keywords:
+  - prediction markets
+  - Polymarket
+  - forecast evaluation
+  - execution cost
