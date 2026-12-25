@@ -1,6 +1,6 @@
 # PolyProp Research • Three studies of Polymarket data
 
-23 December 2026 · [All studies](https://polyprop.app/tools#studies)
+23 December 2026 · [All studies](https://polyprop.app/research) · [Press room](https://polyprop.app/press)
 
 These analyses ask how often leaderboard positions persist, how a change in entry price affects a historical simulation and how forecast errors change as prices move. Each study has an independent, versioned public input. No accounts are joined across sources. The charts and CSVs contain only aggregate results.
 
